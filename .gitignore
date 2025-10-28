@@ -1,0 +1,18 @@
+﻿Debug/
+Release/
+.build/
+*.o
+*.d
+*.elf
+*.map
+*.hex
+*.bin
+.settings/
+.metadata/
+*.log
+*.tmp
+Thumbs.db
+# CubeIDE
+/DebugConfig*/
+*.launch
+*.ioc-backup*
